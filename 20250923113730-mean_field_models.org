@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       7208b434-37e0-4d89-a16b-42b17d30ed7d
+:END:
+#+title: mean field models
+#+filetags: :computational-model-types:
+
+Basically take a model for individual neurons, ensemble average and define a mean field activity. Then parcellate the brain and represent each node's activity with the mean field activity. 

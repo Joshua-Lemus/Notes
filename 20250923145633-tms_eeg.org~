@@ -1,0 +1,9 @@
+:PROPERTIES:
+:ID:       56c83688-7c3a-41c3-bc8e-2563efd5b11e
+:END:
+#+title: TMS-EEG
+#+filetags: :experimental-method
+
+Use [[id:743a9086-e68d-44c3-9fe3-cd12eb2b36b6][TMS]] to stimulate and [[id:c51e6cf6-6ada-4f1e-9888-d6105e30b9cb][EEG]] to record the trajectory of the perturbation.
+Then you can define a "[[id:3ee0d5c4-36aa-4437-b9ef-45aebc3d61ea][perturbation-based connectome]].
+

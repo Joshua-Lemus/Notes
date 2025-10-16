@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID:       2d05a363-2e15-4903-88a2-37da5c7a264f
+:END:
+#+title: Ozdemir et al. (2020)
+#+filetags: :Paper  
+
+Recep A. Ozdemir, Ehsan Tadayon, Pierre Boucher, Davide Momi, Kelly A. Karakhanyan, Michael D. Fox, Mark A. Halko, Alvaro Pascual-Leone, Mouhsin M. Shafi, and Emiliano Santarnecchi. Individualized perturbation of the human connectome reveals reproducible biomarkers of network dynamics relevant to cognition
+
+* Introduction
+They argue for a definition of brain states (not sure if they use this terminology, they say they use [[id:56c83688-7c3a-41c3-bc8e-2563efd5b11e][TMS-EEG]]... "to characterize individual brain dynamics within discrete brain networks at high temporal resolution"), based on the propagation pattern after stimulation using TMS.
+Specifically, they stimulate specific nodes of the [[id:d8feefb7-3150-44d6-9209-7bebd5271f7f][DMN]] and the [[id:e7ab5022-3489-46ed-9006-6bf8526937a4][DAN]], and obtain patterns of propagation, then they show these patterns are more reliable as predictors of cognitive abilities than resting-state EEG dynamics.
+
+They study the reciprocal nature of DMN/DAN, the first being "task-negative" and the second being "task-positive", and attempt to find a causal structure between them, which they argue can be confounded in fMRI-based approaches "due to its correlational nature". 

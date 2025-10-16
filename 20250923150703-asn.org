@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       7b7df9a9-493b-4251-8ffe-0d47b2ca196f
+:ROAM_ALIASES: "anterior salience network"
+:END:
+#+title: ASN
+#+filetags: :resting-state networks:brain-networks:
+

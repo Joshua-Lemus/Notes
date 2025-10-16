@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       dfc5f6b8-cfe4-47d4-bec5-bcd1ace9ae16
+:ROAM_ALIASES: LFP
+:END:
+#+title: Local Field Potentials
+
+Modereately high temporal resolution. The problem is you're averaging over many cell types and you don't know how many, but it can capture a wider repertoire of motifs

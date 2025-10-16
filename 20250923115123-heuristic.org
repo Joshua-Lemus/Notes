@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       a338b599-f92f-46a3-9e8c-79473dca7e9d
+:END:
+#+title: heuristic
+
+Relating to problem solving, an approach taken to finding a "good enough" solution, probably ignoring some information or making some assumptions, be it because the exact solution is unreachable or by time constraints. 

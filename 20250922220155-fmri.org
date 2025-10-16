@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID:       d063ceaa-2cf9-4f96-8928-897ff688169e
+:ROAM_ALIASES: "functional magnetic resonance imaging"
+:END:
+#+title: fMRI
+
+
+A form of [[id:e50f2108-b5d2-44fb-b09b-b1c82c287609][magnetic resonance imaging]].
+
+fMRI has better spatial resolution than [[id:c51e6cf6-6ada-4f1e-9888-d6105e30b9cb][EEG]] but poor temporal resolution, likely “blurring” fast neural dynamics and resolving only pattern combinations with long dwell times and/or high recurrence.
+Among its strongest points is the ease of recording durings cognitive tasks, and among its weakest points is depending on [[id:1fa58053-3e88-49da-be92-76431abdab87][BOLD signal]].
+

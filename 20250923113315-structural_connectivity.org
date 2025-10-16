@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       b024b41b-5e46-40c8-b194-43a6cced5c8c
+:ROAM_ALIASES: SC
+:END:
+#+title: structural connectivity
+

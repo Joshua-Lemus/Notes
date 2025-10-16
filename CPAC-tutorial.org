@@ -1,0 +1,38 @@
+* Motivation
+The [[https://fcp-indi.github.io/docs/][C-PAC documentation]] is actually pretty bad and full of bugs, so I decided to make my own documentation.
+
+* Installing
+C-PAC offers a python package, cpac (and one should not confuse C-PAC with cpac) for "facilitating things", but for the workflow I'm used to, it complicates them. The first and most cumbersome thing they do is teach you how to install C-PAC by first installing cpac. What cpac will do is create a docker/singularity file and then allow you to forget about it, which in my opinion is fine for lazy people, but not for an obsessive person like me.
+So the best way to install it, in my opinion, is to go straightforward with
+#+BEGIN_SRC bash
+    singularity pull shub://FCP-INDI/C-PAC
+    # or maybe this works: # singularity C-PAC_image.sif fcpindi/c-pac
+#+END_SRC
+
+or from a definition file like
+#+BEGIN_SRC bash
+  singularity C-PAC_image.sif < cat "Bootstrap: docker \n From: fcpindi/c-pac \n IncludeCmd: yes \n \n %environment \n FREESURFER_HOME=/usr/lib/freesurfer \n \n %post"
+#+END_SRC
+
+
+* Setting up a data configuration file
+
+When reading the documentation, make sure to change it to your version of C-PAC; for instance, for version 1.8.0, the correct way to create the config file is not the one given in the tutorial for version 1.8.7; the "-" must be changed by "_" ...
+
+#+BEGIN_SRC sh
+  BIDS_DIR="/path/to/bids_data"
+  OUTPUTS_DIR="/path/to/output"
+  singularity run C-PAC_latest.sif $BIDS_DIR $OUTPUTS_DIR cli -- utils data_config new_settings_template
+#+END_SRC
+
+A file named data_settings.yml will appear in the pwd, leaving BIDS_DIR and OUTPUTS_DIR untouched, as promised.
+
+Now the bindings is a bit of a mess with singularity. The link they give in the documentation does not work, probably because of updates in singularity. Apparently, you should actually specify a destination path for the bindings, and the paths filled in the data_settings.yml should refer to the container's paths (the destination path in the binding). 
+I'm not really sure why this didn't work, probably because singularity changes "/home/joshua/" to "~/" and then it can't create "~/path/" not really sure, but if you specify the destination path as "/path/", it goes fine.
+So this is the command I used for getting the configuration file:
+
+#+BEGIN_SRC bash
+singularity run -B ../Data/ds005_downsampled/ds005/:/Data/ds005_downsampled/ds005/ -B ../Data/cpac_config/:/Data/cpac_config/ C-PAC_latest.sif ../Data/ds005_downsampled/ds005/ ../Data/cpac_config/ cli -- utils data_config build /Data/cpac_config/data_settings.yml
+#+END_SRC
+
+Notice how the first 2 arguments for C-PAC_latest.sif's are paths relative to my computer and the last arguments for data_config is relative to the container. That actually makes sense because C-PAC_latest.sif is an "external" program while data_config is "internal", relative to the container. Or maybe it doesn't and the first 2 arguments are needed but not used (as the documentation states and as proved by the fact that I first inputed an incorrect path and no error raised)

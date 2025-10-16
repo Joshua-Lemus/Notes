@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       9489d1f3-b75e-4757-aff4-f96e63702c8b
+:END:
+#+title: binding by syncrhronization hypothesis
+
+It suggests that neuronal groups that oscillate together are representing the same perceptual object. So a group of neurons can represents many things if they oscillate together with other neuronal groups. 

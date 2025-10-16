@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       c51e6cf6-6ada-4f1e-9888-d6105e30b9cb
+:ROAM_ALIASES: EEG
+:END:
+#+title: Electroencephalography
+
+It's great for being non-invasive, and it has a good temporal resolution, but its weak point is its poor spatial resolution

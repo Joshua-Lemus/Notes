@@ -1,0 +1,81 @@
+* Neural dynamics
+- +neural+ [[id:a0424781-dedc-48aa-bf2e-707170ed5777][brain states]] :: "Recurring activity patterns distributed across the brain that emerge from physiological or cognitive processes. These patterns are neurobiological phenomena with functional (e.g., behavioral) relevance" [[id:99f0298c-6dc7-4f4b-9fd4-6e0abf11c900][Greene et. al. (2023)]]. As [[https://pmc.ncbi.nlm.nih.gov/articles/PMC10330476/][Greene et. al. (2023)]] point out, this definition difers between subfields of neuroscience, with meanings ranging from membrane potential fluctuations to patterns of functional connectivity.
+  The interest on brain states is grounded on a theory of mind which makes a direct causal relation between brain states and [[https://en.wikipedia.org/wiki/Mental_state][mental states]], but I can't tell how it's related to computational theory of mind, behaviorism and functionalism (I'm largely ignorant on philosophy of mind). 
+
+- brain state transition :: (See [[id:1cdf894e-f0b7-45ab-b2b6-51f6da245389][Kringelbach, Deco (2020)]]). The dynamical transition from one brain state to another. This can be, for instance, a transition between the Default Mode Network and the Dorsal Attention Network, or a transition between sleep stages.
+  
+- [X] "Achieving a state" :: Manipulating something in order to reproduce a given brain state. Here, "manipulating something" might mean stimulating a biological brain (pharmacologically, electromagnetically, etc), tuning a parameter in a model, or maybe engaging a patient on a task. You might want to do that to recover a patient (transition from a pathological to a physiological state) or to study some phenomenon (maybe study the causal link between a pattern of activity and a mental state)
+  
+- reversible/irreversible transition ::
+
+- Configurations of a model ::
+- Parameters of a model ::
+- Bifurcation diagram :: 
+  - Symmetry breaking in a bifurcation diagram ::
+- Patterns of activity ::
+- Dynamical signature of a state ::
+- Dynamical attractors ::
+- Regional networks (as in "autoassociative hippocampal networks") ::
+- neural oscillations :: oscillation of the activity of neuronal groupes.
+    
+
+* Computational neuroscience
+- Whole-brain models ::
+- Level of detail ::
+- Network structure ::
+- Dataset ::
+- Connectome ::
+- Permutation of a connectome ::
+- Brute force ::
+- Limited model ::
+- Dynamic Causal Modelling :: 
+- Fit a model to the data ::
+- [ ] Capture brain states and transitions ::
+- Neural mass model ::
+  - Neurobiologically-inspired neural mass model ::
+- Multi-scale simulation ::
+- Substrate of a network ::
+- Suitable model :: 
+  
+
+* Physics et. al.
+- Complex system dynamics ::
+- Statistical analysis :: 
+- Dimensionality reduction ::
+- Autoassociative network ::
+- Attractor network :: 
+  
+
+* Pathologies
+- Disorders of Consciousness ::
+- Brain injury ::
+- Lesioned region ::
+- Recovery of a patient ::
+- Prognosis :: 
+
+
+* Brain imaging
+- Brain images ::
+- Multimodal brain images ::
+- Extracting data from brain images :: 
+
+
+* Consciousness therminology
+- level of responsiveness ::
+- arousability ::
+- Sleep stages :: 
+
+
+* Research wordies
+- Testing hypotheses ::
+- Validating a model :: 
+- Validate results :: 
+- Build on an existing model ::
+- [ ] "Assess something" (as in "assess the level of detail of the network" or in "assess the complexity of the different models") ::
+- A framework (as in "advance on a framework for studying brain states" :: 
+
+
+* Some theories of neuroscience
+- Communication through coherence (CTC) :: Proposed by [[id:14d5df76-0993-47af-9b25-c4dbfc09ed62][Fries (2005)]]. 
+- Brain criticality :: 
+- Binding by synchronization (BBS) :: States that neuronal coherence/phase-locking/synchronization is a tag for neurons that represent the same (perceptual) object, forming assemblies and "enlarging the representational capacity of a given pool of neurons" - Fries(2005).  

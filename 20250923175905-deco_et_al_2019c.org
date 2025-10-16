@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       8b579a3d-1134-4edd-9b77-96e894962dce
+:END:
+#+title: Deco et al., 2019c
+#+filetags: :Paper  
+
+"A rich club of interacting brain regions for resting and seven different tasks"

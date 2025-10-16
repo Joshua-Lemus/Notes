@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID:       ae78e20d-2f6e-4612-99d0-82147508ee70
+:END:
+#+title: computational neuroscience
+
+[[id:1cdf894e-f0b7-45ab-b2b6-51f6da245389][Kringelbach, Deco (2020)]] say:
+"The fundamental principle is to link anatomical structure
+with functional dynamics (Deco et al., 2009; Jirsa et al., 2002)"
+
+Types of computational models include:
+- [[id:dae0b238-2810-403c-8830-64d84e3f755f][Spiking neural networks]]
+- [[id:7208b434-37e0-4d89-a16b-42b17d30ed7d][mean field models]]
+- [[id:0a7b2a28-bd76-4e2a-847d-699593a94714][mesoscopic model]]

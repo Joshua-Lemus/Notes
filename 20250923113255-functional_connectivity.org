@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       f980165f-4f64-40c6-8933-30e8dceab34c
+:ROAM_ALIASES: FC
+:END:
+#+title: functional connectivity
+

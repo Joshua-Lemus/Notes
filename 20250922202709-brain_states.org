@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       aa4321dd-bafc-477f-a701-be6095e508c3
+:END:
+#+title: brain states
+
+The concept of brain states comes from the study of the relation of brain dynamics to brain function. 

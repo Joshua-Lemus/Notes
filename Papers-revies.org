@@ -1,0 +1,10 @@
+* Why is everyone talking about brain state?
+[[https://pmc.ncbi.nlm.nih.gov/articles/PMC10330476/pdf/nihms-1899181.pdf][Greene et. al., 2024. Why is everyone talking about brain state?]]
+
+They argue that the semantic definition of a brain state is subfield-specific, and propose to thnk of it as a conceptual framework for studying the link between brain dynamics and function.
+They propose to check for this criteria when doing research on brain states:
+1. A brain state is a product of a specified physiological or cognitive state
+2. It's characterized by a widely distributed pattern of activity or coupling
+3. It affects the organism's future physiology and/or behavior.
+
+They suggest that a comprehensive characterization of a brain state can only be achieved by integrating across scales (considering both temporal and spatial resolution of the level of description). 

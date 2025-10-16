@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID:       d8feefb7-3150-44d6-9209-7bebd5271f7f
+:ROAM_ALIASES: "default-mode network"
+:END:
+#+title: DMN
+#+filetags: :resting-state networks:brain-networks:
+
+Our good olf friend.
+I confuse it with the [[id:8cadef78-144e-4a1e-a324-e0261d84eba0][Resting-State Networks]], but in reality DMN is just one of the RSNs.
+Termed "task-negative" brain state. 

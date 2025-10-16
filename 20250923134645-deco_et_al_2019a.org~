@@ -1,0 +1,9 @@
+:PROPERTIES:
+:ID:       685c155e-5d3d-4c47-b2aa-5489caee448d
+:END:
+#+title: Deco et al. (2019a)
+#+filetags: :Paper:
+
+[[https://www.pnas.org/doi/full/10.1073/pnas.1905534116][Deco et al., Tagliazucchi, Krengelbach. 2019]]. Awakening: Predicting external stimulation to force transitions between different brain states
+
+They propose a quantitative definition of a brain state as a collection of metastable substates together with a probabilistic stability and occurrence frequency. They apply their framework to sleep stages

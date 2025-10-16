@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       60f34aa2-ea61-45a6-b2f2-17e5b76015d3
+:END:
+#+title: Gu et al. (2018)
+#+filetags: :Paper  
+
+[[https://www.sciencedirect.com/science/article/pii/S105381191730005818][Gu et al., 2018]]

@@ -1,0 +1,11 @@
+:PROPERTIES:
+:ID:       8cadef78-144e-4a1e-a324-e0261d84eba0
+:ROAM_ALIASES: "resting-state networks"
+:END:
+#+title: RSNs
+#+filetags: :brain-network  
+
+Included:
+- [[id:d8feefb7-3150-44d6-9209-7bebd5271f7f][DMN]]
+- [[id:e7ab5022-3489-46ed-9006-6bf8526937a4][DAN]]
+- [[id:7b7df9a9-493b-4251-8ffe-0d47b2ca196f][ASN]]

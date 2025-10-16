@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       0a7b2a28-bd76-4e2a-847d-699593a94714
+:END:
+#+title: mesoscopic model
+#+filetags: :computational-model-types:
+
+For example, Hopf model

@@ -1,0 +1,27 @@
+* Motivation
+The [[https://fcp-indi.github.io/docs/][C-PAC documentation]] is actually pretty bad and full of bugs, so I decided to make my own documentation.
+
+* Installing
+C-PAC offers a python package, cpac (and one should not confuse C-PAC with cpac) for "facilitating things", but for the workflow I'm used to, it complicates them. The first and most cumbersome thing they do is teach you how to install C-PAC by first installing cpac. What cpac will do is create a docker/singularity file and then allow you to forget about it, which in my opinion is fine for lazy people, but not for an obsessive person like me.
+So the best way to install it, in my opinion, is to go straightforward with
+#+BEGIN_SRC bash
+singularity C-PAC_image.sif fcpindi/c-pac
+#+END_SRC
+
+or from a definition file like
+#+BEGIN_SRC bash
+  singularity C-PAC_image.sif < cat "Bootstrap: docker \n From: fcpindi/c-pac \n IncludeCmd: yes \n \n %environment \n FREESURFER_HOME=/usr/lib/freesurfer \n \n %post"
+#+END_SRC
+
+
+* Setting up a data configuration file
+
+Maybe it's because of the version the documentation works with, but the correct way to create the config file is not the one given there; the "-" must be changed by "_" ...
+
+#+BEGIN_SRC sh
+  BIDS_DIR="/path/to/bids_data"
+  OUTPUTS_DIR="/path/to/output"
+  singularity run C-PAC_latest.sif $BIDS_DIR $OUTPUTS_DIR cli -- utils data_config new_settings_template
+#+END_SRC
+
+A file named data_settings.yml will appear in the pwd, leaving BIDS_DIR and OUTPUTS_DIR untouched, as promised.

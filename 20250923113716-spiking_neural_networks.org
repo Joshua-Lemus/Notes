@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       dae0b238-2810-403c-8830-64d84e3f755f
+:END:
+#+title: Spiking neural networks
+#+filetags: :computational-model-types:
+
+Model the spike timing of a neural network, in contrast to modeling the membrane potential 

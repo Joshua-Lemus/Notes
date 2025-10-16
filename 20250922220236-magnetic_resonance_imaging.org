@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       e50f2108-b5d2-44fb-b09b-b1c82c287609
+:ROAM_ALIASES: MRI
+:END:
+#+title: magnetic resonance imaging  
+

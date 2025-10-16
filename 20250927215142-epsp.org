@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       fa521cff-99a7-4468-b16c-9f908402c2db
+:ROAM_ALIASES: "excitatory post-synaptic potential"
+:END:
+#+title: EPSP
+
+A depolarization of the postsynaptic neuron that makes it more likely to fire an action potential (if many EPSPs sum up and they reach the firing threshold, you get an AP)

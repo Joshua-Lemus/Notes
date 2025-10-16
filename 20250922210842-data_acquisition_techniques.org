@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID:       6fe4478e-5dad-4b7a-82ea-20628a359ff8
+:END:
+#+title: data acquisition techniques
+
+Different techniques to capture brain activity:
+
+- [[id:db61e2be-3e1c-4bd7-ab17-c35240fd6734][2p calcium imaging]]
+- [[id:5b7e9d45-9ecd-4b97-a564-15af427439e7][single-photon calcium imaging]]
+- [[id:dfc5f6b8-cfe4-47d4-bec5-bcd1ace9ae16][Local Field Potentials]]
+- [[id:c51e6cf6-6ada-4f1e-9888-d6105e30b9cb][Electroencephalography]]
+- [[id:d063ceaa-2cf9-4f96-8928-897ff688169e][fMRI]]

@@ -1,0 +1,98 @@
+:PROPERTIES:
+:ID:       1cdf894e-f0b7-45ab-b2b6-51f6da245389
+:END:
+#+title: Kringelbach, Deco (2020)
+#+filetags: :Paper  
+
+[[https://www.sciencedirect.com/science/article/pii/S2211124720311177][Kringelbach, Deco (2020)]]. Morten L. Kringelbach (Oxford) and Gustavo Deco (Barcelona). Brain States and Transitions: Insights from Computational Neuroscience. Cell Reports Review. 2020.
+
+* Introduction
+They mention the lack of a common definition for what a brain state is, and they say computational neuroscience can offer a "mechanistic framework" for characterizing them.
+They offer a dynamical definition of a brain state: "Brain states consist of the continuously evolving dynamics of widespread networks that are characterized by condition-dependent self-organization, going through stable, ‘‘quasi-stable,’’ high or low activities, and transient arrangements". This is in contrast with the trend of characterizing static pictures of the brain, and they argue that the (spatiotemporal) information processing capabilities of the brain can't be understood from static characterizations.
+
+As they're aiming to use whole-brain models to seek a "mechanistic" explanation of brain dynamics linked to cognitive/physiological states, they say it's important to find a definition and a measure of brain sates that takes the most advantage of the things such model can output.
+It's important to notice that brain state dynamics and organization are emergent properties of the computational
+
+* Principles of Brain States Revealed by Whole-Brain Modeling
+As main ingredients are local dynamics and structural connectivity, they mention the challenges each part faces. Structural connectivity is only approximately accessible in the human brain
+
+
+* Brain States: Descriptions of Dynamics
+They argue for a tool they designed: leading eigenvector dynamics analysis (LEiDA). It takes BOLD phase signals (Hilbert transform), as a measure of synchronization, for all regions, create a phase coherence matrix, extract the leading eigenvector of the matrix, and then PMS is computed using "a clustering algorithm on all the concatenated leading eigenvectors for all time points in all participants".
+I actually didn't understand, but they argue it's defined from fluctuations and it avoids "overlapping states determined by subspace methods". 
+Of course, they have been able to replicate it ina whole-brain model, particularly in sleep (Deco et al., 2019a)
+
+
+* Forcing Controlled Transitions: Model-Based and Empirical Evidence
+
+A goal for neuroscience is to force the transition of a brain state to another. They mention the possibility to externally control the dynamical trajectory of the brain activity, continuously predicting it from a computational model, as proposed by Gu et al. (2017), but as Tu et al. (2018) have argued, this is not feasible. 
+They propose an alternative they call "homeostatic rebalancing": using whole-brain models to predict loci of stimulation that will lead the brain to self-organize towards the desired brain state.
+They mention Massimini's work on (TMS)-EEG and the perturbation complexity index (PCI) (Casali et al., 2013; Ferrarelli et al., 2010; Massimini et al., 2005).
+Another approach is deep brain stimulation. 
+
+One of the challenges for validating these models is our limited capacity to stimulate the brain. 
+
+* Forcing Controlled Transitions: Insights from Whole-Brain Models
+They review their work in [[id:685c155e-5d3d-4c47-b2aa-5489caee448d][Deco et al. (2019a)]]. Basically, they model both deep sleep and awake conditions, and then they stimulate different regions, let the brain self-organize and see which stimulation techniques led to a state closer to the other one (sleep to awake and awake to sleep). 
+Importantly, they say it was much easier to find targets for the transition from sleep to awake than for the awake to sleep transition, the later requiring higher levels of stimulation and much more specific targets.
+
+
+* Functional Hierarchical Organization: Toward Better Descriptions of a Brain State
+
+Knowing about the hierarchical structure of the brain can help narrow the candidates for regions for stimulation.
+A promising tool for quantifying the hierarchical structure of the brain is applying harmonic modes to functional connectivity; having bidirectional connectivity also helps a lot, we know a lot of outgoing tracts might mean higher hierarchical order, while a lot of incoming tracts can mean higher level of integration. They used this in [[id:8b579a3d-1134-4edd-9b77-96e894962dce][Deco et al., 2019c]].
+
+To force transitions between brain states, a good approach would be to think of the dedicated networks, look for hierarchical structures, and stimulate from the top down.
+
+* Bibliography
+
+** On using [[id:f980165f-4f64-40c6-8933-30e8dceab34c][FC]] together with [[id:b024b41b-5e46-40c8-b194-43a6cced5c8c][SC]] for [[id:ed419f67-b0ba-40f4-af4b-ca294137d0b1][Effective Connectivity]].
+- Gilson et al., 2016 :: 
+- Pallare´ s et al., 2018 ::
+
+** On types of models:
+- Deco et al., 2017b :: Hopf model
+- Freyer et al., 2012 :: Hopf model
+- Gilson et al., 206 :: On adapting effective connectivity to empirical data
+- [[id:3e508d40-0e86-45fa-a5bd-b0a3ce833bf9][Breakspear et al., 2010]]. Computational models of the brain: From structure to function :: "the emerging collective macroscopic behavior of brain models depends only weakly on individual neuron behavior"
+
+** Brain states as attractors of interacting brain regions
+- [[id:8d601d84-335e-4b40-8b0c-b7a99b018379][Deco and Jirsa, 2012]]. Ongoing cortical activity at rest: Criticality, multistability, and ghost attractors :: a discussion about it
+- [[id:60f34aa2-ea61-45a6-b2f2-17e5b76015d3][Gu et al., 2018]]. Optimal trajectories of brain transitions :: theoretical work (?)
+- Shanahan, 2010.  Metastable chimera states in community-structured oscillator networks Available to Purchase  :: Against it. Synchronization and desynchronization can coexist in a network of oscillators
+- Tognoli and Kelso, 2014. The Metastable Brain :: Against static views, discusses metastability.
+
+** On LEiDA
+- [[id:685c155e-5d3d-4c47-b2aa-5489caee448d][Deco et al., 2019a]]. Awakening: Predicting external stimulation to force transitions between different brain states :: They propose a definition of brain states as an ensemble of metastable substates and showcase the use of LEiDA. 
+- Cabral et al., 2017. Cognitive performance in healthy older adults relates to spontaneous switching between states of functional connectivity during rest. Sci. Rep. 7, 5135 :: Foundational paper, I think
+
+** On controling brain states externally
+- Gu et al., 2017 :: It's possible to control the dynamical trajectory of brain activity by external stimulation predicted by a computational model
+- Tu et al., 2018. Warnings and caveats in brain controllability. Neuroimage 176, 83–91 :: It's not viable.
+- "Homeostatic rebalaning"
+
+** On (TMS)-EEG:
+- Casali et al., 2013;
+- Ferrarelli et al., 2010;
+- Massimini et al., 2005
+- [[id:2d05a363-2e15-4903-88a2-37da5c7a264f][Ozdemir et al., 2020]]. Individualized perturbation of the human connectome reveals reproducible biomarkers of network dynamics relevant to cognition :: high temporal resolution characterization of a brain transition between resting-state networks, provoked by TMS. Found "network-specific source-level EEG propagation patterns that were highly reproducible across sessions 1 month apart"
+
+** On deep brain stimulation
+- Kringelbach et al., 2007 :: foundational paper, I think
+
+** On non-human whole-brain models
+- Deco et al., 2014a :: primates
+- Shen et al., 2019 :: primates
+- Melozzi et al., 2017 :: rodents
+
+** On sleep to awake transitions
+- Stevner et al., 2019 :: describes the states, I think
+- [[id:685c155e-5d3d-4c47-b2aa-5489caee448d][Deco et al., 2019a]] :: The paper in which they do the transition in a WBM.
+- [[id:a8ee41b4-c511-4c8b-a9cb-1a1f372c067f][Tagliazucchi and Laufs, 2014]]. Decoding wakefulness levels from typical fMRI resting-state data reveals reliable drifts between wakefulness and sleep. Neuron 82, 695–708. :: The data for Deco et al., 2019a
+
+** On understanding the brain organization
+
+- Viadurre et al., 2017 :: Characterization of the brain's fundamental metabstable states
+- Preti and Vand De ville, 2019 :: Decomposing functional data on harmonic modes of structural connectivity, using graph signal processing.
+- Glomb et al., 2019 :: applying harmonic modes to functional connectivity
+- [[id:8b579a3d-1134-4edd-9b77-96e894962dce][Deco et al., 2019c]]

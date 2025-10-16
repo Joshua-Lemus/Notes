@@ -1,0 +1,5 @@
+:PROPERTIES:
+:ID:       ed419f67-b0ba-40f4-af4b-ca294137d0b1
+:END:
+#+title: Effective Connectivity
+

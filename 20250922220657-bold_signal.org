@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       1fa58053-3e88-49da-be92-76431abdab87
+:ROAM_ALIASES: "blood-oxygen-dependent signal"
+:END:
+#+title: BOLD signal
+
+

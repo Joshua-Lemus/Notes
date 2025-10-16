@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID:       3463f9e8-6b58-477d-a246-686a19d1e16e
+:END:
+#+title: arousal
+
+Arousal refers to the physiological and psychological state of being awake and consciously perceiving stimuli
+
+"Key emergent trends include a negative coupling between pupil diameter and brain activity in sensorimotor regions[48], and a positive coupling between pupil diameter and brain activity in higher-order areas, such as the frontoparietal network[38,48]. Further, increased network integration is a hallmark of increased arousal, as indexed by pupil size[39], consistent with the idea that increased arousal and related brain activity track increased attention and task performance[48], though likely only to a point[4].
+...
+ In humans, moderate arousal increases brain integration, facilitating task performance, an effect apparently driven by the catecholaminergic system[59]. Interestingly, in rodents, increasing arousal coincides with global cortical desynchronization (as in humans[60]), a population-level suppression in spontaneous activity[61] (although notably some cell-types exhibit higher levels of activity[62]), and increased task engagement[57,58]; an inverse relationship between arousal and BOLD and global signal amplitude has similarly been noted in humans[63,64]." -[[id:99f0298c-6dc7-4f4b-9fd4-6e0abf11c900][Greene et. al. (2023)]]. 
+
+ 

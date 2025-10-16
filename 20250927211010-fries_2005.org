@@ -1,0 +1,65 @@
+:PROPERTIES:
+:ID:       14d5df76-0993-47af-9b25-c4dbfc09ed62
+:END:
+#+title: Fries (2005)
+#+filetags: :Paper  
+
+Very classic paper, it seems. It proposes that neuronal activity oscillations open a window to communication among neuronal groups, and the interaction is only effective when their oscillations are coherent.
+
+* Introduction
+Pascal Fries says top-down communication changes the communication structure between brain areas. 
+He argues that the anatomical structure for communication is not flexible enough for cognitive demands, so there must be an effective communication structure working on top of it. Then he proposes this communication to be made possible by phase-locking oscillatory activity (it's the substrate of the communication structure).
+It's based on:
+- neuronal groups can oscillate
+- the oscillations of activity constitute oscillations of excitability and this affects the likelihood of spiking and the sensitivity to inputs. 
+
+He distinguishes coherence, phase-locking and syncronization, but these 3 have the same effect of controlling effective communication.
+He says the [[id:9489d1f3-b75e-4757-aff4-f96e63702c8b][binding-by-syncrhronization]] (BBS) hypothesis is compatible with the CTC hypothesis, but they differ on the first being a theory on how things are represented in the brain, the second is a theory on what makes communication in the brain possible. 
+
+* Feedforward models of neuronal communication and their neurophysiological tests
+So the predominant model back then was that neuronal groups send messages by increasing/decreasing their firing rates, and receiving neuronal groups modulated their activity accordingly. Turns out that, when Tsodyks and Markram tested the effect on [[id:fa521cff-99a7-4468-b16c-9f908402c2db][EPSP]]s of increasing a firing rate is that the EPSP amplitude actually decreases and at big enough firing rate, no response is observed.
+Later, Aouz and Gray showed (in visual neurons of cats), indirectly, that when the firing rate (represented as the subthreshold potential before a stimulus) increased, the firing threshold increased linearly, although it decreased as a function of the slope before firing. So, if you fire one presynaptic neuron wiht high frequency, you get less excitation, but if you fire many presynaptic neurons with high frequency, you get lower thresholds (more excitation).
+So if a neuron group wants its message to be effective, its neurons must fire synchronously. This is precisely what's going on during gamma oscillations, which have been found to be modulated by stimulus- and cognitive-parameters. 
+
+* Neuronal communication through neuronal coherence
+Consider now that when a group of neurons fire, not only their output is affected, but also its sensitivity to input. So the sending message would be meaningless if the receiving group is on a moment of minimal excitability.
+For this scheme of comunication (in which sender-receiver must be on the same state of maximal excitability for maximal efficiency of communication) to be reliable, 3 conditions must be met:
+- neuronal oscillations must be regular so the prediction of the timing is reliable
+- The sending time must be constant
+- The sending group has to make sure the receiving group will be at a peak of excitability when the message arrives. 
+
+** The putative role of different frequency bands
+For unidirectional communication, the case might be solved, the sender adapts to the intrinsic oscillation of the receiver or viceversa; but communication in the brain is mostly bidirectional, and then we have problems (unless the conduction delays corresponded to the frequency: I send in this cycle and the message is received on the next cycle. But this is not the case for cortical neurons, where oscillations range between 30 and 100 Hz, and conduction delays range between 1 and 3 ms; but this could be the case for slow oscillations, like delta-waves between 1 and 3 Hz, or even theta or alpha waves). 
+
+** Selective coherence for selective communication
+We all know what happens when all neurons synchronize (epilepsy).
+So ways to not communicate could be oscillating out of phase or even having the same phase but different conduction delays, but that's doesn't seem to be how nature does; neurons seem to non-communicate by being non-coherent, either by not oscillating or by oscillating on a broad band in the frequency domain. Notice that this is for long times, if you only see a  short time you might look at something that looks out-of-phase, but then ithe phase relationship might change.
+
+
+* Coherence, competition and binding
+He proposes a scheme (and an experiment) that'd explain how certain areas work together and other don't. Imagine two stimuli competing for visual attention. Both stimuli send a message to the next visual processing stage, but they do so at different frequencies. The attended stimulus will be that which is more coherent with the oscillations of the higher processing stage.
+If proven correct, this would be an example of how top-down regulation works (through oscillation frequencies; that is, temporal information).
+They mention that thalamic nuclei would be great for selecting the distribution of the flow of information, because their high anatomical connectivity allow them to select which frequencies to broadcast.
+
+* My thoughts
+This hypothesis seems to be widely adopted. Even I adpoted it implicitly by assuming coherent oscillations represent functional connectivity. I didn't really know about this hypothesis back then, and to be completely honest, I wasn't so sure about why coherent oscillations are so important (I simply said if they all work together, they are more efficient).
+I wonder how well tested this hypothesis is, and what predictions it makes when using the machinery of complex systems dynamics.
+
+One thing I didn't understand (I think it wasn't touched on the paper) is how to ensure efficient bilateral communication when conduction delay is not compatible with oscillation frequency. It might become clearer when I study the concept of phase-locking value. 
+
+One idea I got from it is why some people believe the thalamus could be key for consciousness, as it could orchestrate the broadcast of information (would that make it a candidate for the "global network workspace switch"?). 
+
+* Bibliography
+** On neuronal (activity) oscillations
+- 1,2
+
+** On binding by synchronization
+- 3 -- 7
+
+
+** On neuronal oscillations being regular
+- 17, 20, 23, 29, 30
+
+
+** On reliability of AP conduction times
+- 31,32 :: seems to be the case that, irrespective of the distance of the receiving neurons of an axonal tree, all receiving neurons get a spike synchronously.

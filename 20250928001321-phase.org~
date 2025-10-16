@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       88bfb79b-939f-488e-b9c6-53e13ac4740f
+:END:
+#+title: phase
+
+Phase goes from 0 to 2 pi (and then it cycles); phase is 0 on the peak and pi on the trough, the standard for a cosine wave. 

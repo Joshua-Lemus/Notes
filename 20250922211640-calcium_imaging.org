@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       51b8dce5-f52c-42ea-bf0d-8b385f104483
+:END:
+#+title: calcium imaging
+
+Measure calcium activity as a signature of neuron activity. It's highly specific, as it can tell you things about types of activity and cell types

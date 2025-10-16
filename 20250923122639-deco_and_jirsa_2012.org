@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       8d601d84-335e-4b40-8b0c-b7a99b018379
+:END:
+#+title: Deco and Jirsa (2012)
+#+filetags: :Paper  
+
+[[https://www.scopus.com/pages/publications/84857802687][Deco and Jirsa, 2012]]. Ongoing cortical activity at rest: Criticality, multistability, and ghost attractors

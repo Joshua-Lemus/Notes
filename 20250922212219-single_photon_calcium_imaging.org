@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       5b7e9d45-9ecd-4b97-a564-15af427439e7
+:ROAM_ALIASES: "1p calcium imaging" "1p imaging"
+:END:
+#+title: single-photon calcium imaging
+
+It's "likened to whole-brain [[id:dfc5f6b8-cfe4-47d4-bec5-bcd1ace9ae16][LFP]]"

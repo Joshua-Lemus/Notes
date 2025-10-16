@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       db61e2be-3e1c-4bd7-ab17-c35240fd6734
+:ROAM_ALIASES: "two-photon calcium imaging" "2-photon calcium imaging"
+:END:
+#+title: 2p calcium imaging
+
+It's a form of [[id:51b8dce5-f52c-42ea-bf0d-8b385f104483][calcium imaging]]. 
+It offers the advantage of being cell-specific, but its spatial extension is limited

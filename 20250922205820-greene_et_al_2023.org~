@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID:       99f0298c-6dc7-4f4b-9fd4-6e0abf11c900
+:END:
+#+title: Greene et. al. (2023)
+#+filetags: :Paper  
+
+The authors argue the concept of "brain states" is not uniquely defined if neuroscience, but it has rather different definitions in subfields. For instance, for a neurobiologist, a brain state during anaesthesia might be defined by the membrane properties of neurons, whilst by a computational neuroscientist the same brain state might be characterized by certain patterns of oscillations.
+Starting with the way a "brain state" can be defined, it varies in the spatiotemporal scale of the instrument; for instance, LFP recording is very local and has very high temporal resolution, whilst an MRI recording can be very global with low temporal resolution. Thus, different [[id:6fe4478e-5dad-4b7a-82ea-20628a359ff8][data acquisition techniques]] offer only a limited view of the phenomenon.
+They propose using a multimodal approach to define a brain state. 
+
+Starting with the description of physiological changes, they use the example of [[id:3463f9e8-6b58-477d-a246-686a19d1e16e][arousal]], as measured from markers like pipil dilation, heart and respiratory rates, etc. For instance, there is a proven bidirectional correlation between pupil dilation and stereotyped patterns of activity at different levels, from circuit-level to whole-brain level.
+They describe how a physiologically-induced brain state, like increased arousal or hunger, can affect the performance of a cognitive task.
+
+Going to brain states induced by cognitive processes, they begin by explaining how carefully-controled task paradigms and naturalistic paradigms can be used to study brain states. It's well documented, for instance, that long-range functional connectivity strength ("[[id:dbb6e5cd-2adf-4b6b-8711-04a84da9b3c1][integratifon]]") is increased during cognitively demanding tasks.
+In general, cognitive tasks limit the number of accessible brain states, and growing evidence shows the resting state activity is shaped by task changes in activity.
